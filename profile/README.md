@@ -4,7 +4,7 @@
 
 AmbesaSQL® is a SQL database for .NET: a server for all your applications, or the engine embedded in one of them. A query returns complete objects, with their relations already nested, without JOINs.
 
-More at [ambesasql.com](https://ambesasql.com).
+More at [ambesasql.com](https://ambesasql.com), and the documentation, in English and Spanish, at [docs.ambesasql.com](https://docs.ambesasql.com).
 
 ## Public repositories
 
@@ -25,7 +25,6 @@ More at [ambesasql.com](https://ambesasql.com).
 | [ambesasql-cryptography-dotnet](https://github.com/ambesasql/ambesasql-cryptography-dotnet) | The cryptography of .NET for the embedded engine, with no algorithm of our own |
 | [ambesasql-cryptography-browser](https://github.com/ambesasql/ambesasql-cryptography-browser) | The cryptography of the browser, WebCrypto, for the engine in WebAssembly applications |
 | [ambesasql-randomness-dotnet](https://github.com/ambesasql/ambesasql-randomness-dotnet) | The random values of .NET for the embedded engine: `RANDOM()` and the UUID functions |
-| [ambesasql-docs](https://github.com/ambesasql/ambesasql-docs) | The documentation, published at [docs.ambesasql.com](https://docs.ambesasql.com): SQL reference, examples, guides and migration, in English and Spanish |
 | [ambesasql-specifications](https://github.com/ambesasql/ambesasql-specifications) | The specifications of the wire protocol and of the `PASSWORD` type, for whoever implements them |
 | [ambesasql-migration](https://github.com/ambesasql/ambesasql-migration) | The library that converts the SQL and the documents of other databases to AmbesaSQL®: SQL Server, PostgreSQL, MySQL, MariaDB, Oracle, SQLite, Cassandra, Cosmos DB, Couchbase, MongoDB and DynamoDB |
 | [ambesasql-converter](https://github.com/ambesasql/ambesasql-converter) | The converter from the SQL of other engines to AmbesaSQL®. It runs in the browser, and the SQL is not sent anywhere |
@@ -53,7 +52,7 @@ The engine and the server are private, but they are not a black box: your compan
 | `ambesasql-tests` | The tests that check several repositories together, and the benchmarks |
 | `ambesasql-samples` | The sample applications, and the scripts behind the examples in the documentation |
 
-- **The private repositories added during that year are included too.** If the request is rejected, the money is returned.
+- **The repositories added to this list during that year are included too.** If the request is rejected, the money is returned.
 - **For companies and self-employed professionals**, with a signed confidentiality agreement.
 - **To read and evaluate the code**, not to use, change or share it.
 
