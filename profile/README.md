@@ -38,7 +38,7 @@ The engine and the server are private, but they are not a black box: your compan
 
 **One request and one payment of €13, plus tax, open all of them for one year.**
 
-**[Request access to all the private repositories](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code)**
+**[Request access to all the private repositories](https://ambesasql.com/source-access)**
 
 | Included | What you can read |
 |---|---|
@@ -55,8 +55,6 @@ The engine and the server are private, but they are not a black box: your compan
 - **The repositories added to this list during that year are included too.** If the request is rejected, the money is returned.
 - **For companies and self-employed professionals**, with a signed confidentiality agreement.
 - **To read and evaluate the code**, not to use, change or share it.
-
-In your email, include the name of your company, its country and the GitHub account that will read the code.
 
 ## Experiments
 
