@@ -37,21 +37,23 @@ More at [ambesasql.com](https://ambesasql.com).
 
 The engine and the server are private, but they are not a black box: your company can read their code before trusting them with its data.
 
-| Repository | What you can read | Access |
-|---|---|---|
-| `ambesasql-engine` | The database engine: the SQL, the storage format, the transactions, the indexes and the encryption | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-engine) |
-| `ambesasql-server` | AmbesaSQL® Server, with Portunus and Estuario | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-server) |
-| `ambesasql-licensing` | How the licenses are checked | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-licensing) |
-| `ambesasql-users` | The users and their permissions | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-users) |
-| `ambesasql-gpu` | The calculations on the graphics card | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-gpu) |
-| `ambesasql-platforms` | The packages that join the engine with its storage and its cryptography: disk, memory and browser | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-platforms) |
-| `ambesasql-data-embedded` | The ADO.NET provider on the embedded engine | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-data-embedded) |
-| `ambesasql-tests` | The tests that check several repositories together, and the benchmarks | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-tests) |
-| `ambesasql-samples` | The sample applications, and the scripts behind the examples in the documentation | [Request](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code%3A%20ambesasql-samples) |
+**One request and one payment of €13, plus tax, open all of them for one year.**
 
-One request is for all of them:
+**[Request access to all the private repositories](mailto:info@ambesasql.com?subject=Access%20to%20the%20AmbesaSQL%20code)**
 
-- **€13, plus tax, for one year.** One payment opens all the private repositories, also the ones added during that year. If the request is rejected, the money is returned.
+| Included | What you can read |
+|---|---|
+| `ambesasql-engine` | The database engine: the SQL, the storage format, the transactions, the indexes and the encryption |
+| `ambesasql-server` | AmbesaSQL® Server, with Portunus and Estuario |
+| `ambesasql-licensing` | How the licenses are checked |
+| `ambesasql-users` | The users and their permissions |
+| `ambesasql-gpu` | The calculations on the graphics card |
+| `ambesasql-platforms` | The packages that join the engine with its storage and its cryptography: disk, memory and browser |
+| `ambesasql-data-embedded` | The ADO.NET provider on the embedded engine |
+| `ambesasql-tests` | The tests that check several repositories together, and the benchmarks |
+| `ambesasql-samples` | The sample applications, and the scripts behind the examples in the documentation |
+
+- **The private repositories added during that year are included too.** If the request is rejected, the money is returned.
 - **For companies and self-employed professionals**, with a signed confidentiality agreement.
 - **To read and evaluate the code**, not to use, change or share it.
 
